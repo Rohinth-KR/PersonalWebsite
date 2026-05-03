@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# build
+.next/
+out/
+build/
+
+# misc
+.DS_Store
+*.pem
+.env
+.env*.local
+
+# debug
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# original source files (already copied to public/)
+mypic.jpg
+mypicvit.jpg
+RohinthKR_CV.pdf
+Yellow_streaks_moving_fluid_wave_202605031300.mp4
